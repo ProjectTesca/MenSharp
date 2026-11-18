@@ -1,5 +1,5 @@
 [project]
-site_url = "https://www.example.com/"
+site_url = "https://mensharp-docs.projecttesca.workers.dev/"
 site_name = "MenSharp Docs"
 site_description = "C# を Udon Assembly へコンパイルする MenSharp のドキュメントです。"
 # site_author = "Your name"

@@ -1,0 +1,7 @@
+{
+  "name": "mensharp-docs",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^4.162.0"
+  }
+}
