@@ -1,6 +1,8 @@
 ---
 icon: lucide/library
 description: MenSharp 専用の標準ライブラリ
+tags:
+  - 標準ライブラリ
 ---
 
 # 標準ライブラリ

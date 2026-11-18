@@ -1,6 +1,11 @@
 ---
 icon: lucide/globe
 description: MenSharp.Net.Http で文字列と JSON を取得する
+tags:
+  - 標準ライブラリ
+  - HTTP
+  - async
+  - Result
 ---
 
 # HTTP

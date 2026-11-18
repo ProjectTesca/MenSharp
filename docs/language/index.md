@@ -1,6 +1,8 @@
 ---
 icon: lucide/code
 description: MenSharp で使える C# の記法
+tags:
+  - 言語機能
 ---
 
 # 言語機能

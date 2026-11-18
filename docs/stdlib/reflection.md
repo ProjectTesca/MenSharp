@@ -1,6 +1,9 @@
 ---
 icon: lucide/scan-search
 description: MenSharp.Reflection の静的リフレクション
+tags:
+  - 標準ライブラリ
+  - リフレクション
 ---
 
 # 静的リフレクション

@@ -1,6 +1,9 @@
 ---
 icon: lucide/list
 description: List、Dictionary、LINQ、イテレータ
+tags:
+  - 言語機能
+  - LINQ
 ---
 
 # コレクションと LINQ

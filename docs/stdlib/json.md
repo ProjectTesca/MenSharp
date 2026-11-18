@@ -1,6 +1,10 @@
 ---
 icon: lucide/braces
 description: MenSharp.Json で JSON を読み書きする
+tags:
+  - 標準ライブラリ
+  - JSON
+  - Result
 ---
 
 # JSON

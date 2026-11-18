@@ -1,6 +1,9 @@
 ---
 icon: lucide/timer
 description: async/await、Task、Scheduler
+tags:
+  - 言語機能
+  - async
 ---
 
 # async / await

@@ -1,6 +1,11 @@
 ---
 icon: lucide/component
 description: Behaviour どうしの呼び出し、エンジン API、例外
+tags:
+  - 言語機能
+  - Behaviour
+  - 例外
+  - VRChat
 ---
 
 # Behaviour と例外

@@ -1,6 +1,8 @@
 ---
 icon: lucide/circle-help
 description: 対応プラットフォームとライセンス
+tags:
+  - VRChat
 ---
 
 # Q&A

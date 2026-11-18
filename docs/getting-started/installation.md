@@ -1,6 +1,9 @@
 ---
 icon: lucide/download
 description: VCC または ALCOM に MenSharp を追加する
+tags:
+  - はじめる
+  - VRChat
 ---
 
 # インストール

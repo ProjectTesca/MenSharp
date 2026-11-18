@@ -1,6 +1,8 @@
 ---
 icon: lucide/play
 description: スクリプトを書いて Udon Assembly へコンパイルする
+tags:
+  - はじめる
 ---
 
 # 使い方

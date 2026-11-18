@@ -31,6 +31,7 @@ nav = [
     { "Behaviour と例外" = "language/behaviours.md" },
   ] },
   { "Q&A" = "faq.md" },
+  { "タグ" = "tags.md" },
 ]
 
 extra_css = ["stylesheets/extra.css"]
@@ -48,6 +49,35 @@ name = "Discord"
 icon = "fontawesome/brands/x-twitter"
 link = "https://x.com/project_tesca"
 name = "Discord"
+
+[project.extra.tags]
+"はじめる" = "start"
+"標準ライブラリ" = "stdlib"
+"言語機能" = "language"
+async = "async"
+Result = "result"
+HTTP = "http"
+JSON = "json"
+LINQ = "linq"
+"例外" = "exception"
+VRChat = "vrchat"
+"リフレクション" = "reflection"
+Behaviour = "behaviour"
+
+[project.theme.icon.tag]
+default = "lucide/hash"
+start = "lucide/rocket"
+stdlib = "lucide/library"
+language = "lucide/code"
+async = "lucide/timer"
+result = "lucide/git-branch"
+http = "lucide/globe"
+json = "lucide/braces"
+linq = "lucide/list"
+exception = "lucide/triangle-alert"
+vrchat = "simple/vrchat"
+reflection = "lucide/scan-search"
+behaviour = "lucide/component"
 
 [project.theme]
 # variant = "classic"
@@ -104,6 +134,8 @@ accent = "custom"
 # [[project.extra.social]]
 # icon = "fontawesome/brands/mastodon"
 # link = "https://fosstodon.org/@user"
+
+[project.plugins.tags]
 
 [project.markdown_extensions]
 abbr = {}

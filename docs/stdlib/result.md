@@ -1,6 +1,9 @@
 ---
 icon: lucide/git-branch
 description: Result<T, E> と Option<T> の分岐
+tags:
+  - 標準ライブラリ
+  - Result
 ---
 
 # `Result<T, E>` と `Option<T>`

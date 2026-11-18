@@ -1,6 +1,9 @@
 ---
 icon: lucide/package
 description: MenSharp で作ったパッケージとワールドの配布
+tags:
+  - はじめる
+  - VRChat
 ---
 
 # 配布
