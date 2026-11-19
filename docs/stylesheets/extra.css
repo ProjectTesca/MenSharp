@@ -88,6 +88,21 @@ body {
   background-color: #e5d4b1;
 }
 
+.md-typeset .md-tag[href]:hover,
+.md-typeset .md-tag[href]:focus,
+.md-search .md-tag[href]:hover,
+.md-search .md-tag[href]:focus {
+  color: var(--tesca-ink);
+  background-color: #e5d4b1;
+}
+
+.md-typeset .md-tag-icon[href]:hover:before,
+.md-typeset .md-tag-icon[href]:focus:before,
+.md-search .md-tag-icon[href]:hover:before,
+.md-search .md-tag-icon[href]:focus:before {
+  background-color: var(--tesca-ink);
+}
+
 .md-nav--secondary .md-nav__link,
 .md-nav--secondary .md-nav__link code {
   color: var(--tesca-ink);
