@@ -22,11 +22,11 @@ https://vpm.tesca.io/vpm.json
 
         `https://vpm.tesca.io/vpm.json` を VPM リポジトリとして追加します。
 
-        ![VCC に VPM リポジトリを追加する](../assets/vcc0.png)
+        ![VCC に VPM リポジトリを追加する](../assets/vcc-add-repository.png)
 
         プロジェクトを新規作成するか、既存プロジェクトの管理画面を開いて MenSharp を追加します。
 
-        ![VCC のプロジェクトに MenSharp を追加する](../assets/vcc1.png)
+        ![VCC のプロジェクトに MenSharp を追加する](../assets/vcc-add-mensharp.png)
 
     === "Zip"
 
@@ -34,11 +34,11 @@ https://vpm.tesca.io/vpm.json
 
         設定のパッケージタブから、展開したフォルダを選択します。
 
-        ![VCC に Zip パッケージを追加する](../assets/vcczip.png)
+        ![VCC に Zip パッケージを追加する](../assets/vcc-add-user-package.png)
 
         プロジェクトを新規作成するか、既存プロジェクトの管理画面を開いて MenSharp を追加します。
 
-        ![VCC のプロジェクトに MenSharp を追加する](../assets/vcc1.png)
+        ![VCC のプロジェクトに MenSharp を追加する](../assets/vcc-add-mensharp.png)
 
 === "ALCOM"
 
@@ -46,11 +46,11 @@ https://vpm.tesca.io/vpm.json
 
         `https://vpm.tesca.io/vpm.json` を VPM リポジトリとして追加します。
 
-        ![ALCOM に VPM リポジトリを追加する](../assets/alcom0.png)
+        ![ALCOM に VPM リポジトリを追加する](../assets/alcom-add-repository.png)
 
         プロジェクトを新規作成するか、既存プロジェクトの管理画面を開きます。登録したパッケージをプロジェクトにインストールします。
 
-        ![ALCOM のプロジェクトに MenSharp を追加する](../assets/alcom1.png)
+        ![ALCOM のプロジェクトに MenSharp を追加する](../assets/alcom-add-mensharp.png)
 
     === "Zip"
 
@@ -58,10 +58,10 @@ https://vpm.tesca.io/vpm.json
 
         設定のユーザーパッケージタブから、展開したフォルダを選択します。
 
-        ![ALCOM に Zip パッケージを追加する](../assets/alcomzip.png)
+        ![ALCOM に Zip パッケージを追加する](../assets/alcom-register-package.png)
 
         プロジェクトを新規作成するか、既存プロジェクトの管理画面を開きます。登録したパッケージをプロジェクトにインストールします。
 
-        ![ALCOM のプロジェクトに MenSharp を追加する](../assets/alcom1.png)
+        ![ALCOM のプロジェクトに MenSharp を追加する](../assets/alcom-add-mensharp.png)
 
 追加できたら、[使い方](usage.md)へ進んでください。

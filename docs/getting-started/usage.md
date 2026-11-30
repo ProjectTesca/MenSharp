@@ -13,13 +13,13 @@ tags:
 
 `Assets/MenSharp` に C# スクリプト `Test.cs` を作成します。
 
-![Assets/MenSharp に Test.cs を作成する](../assets/unity0.png)
+![Assets/MenSharp に Test.cs を作成する](../assets/unity-create-script.png)
 
 ## コンポーネントを追加する
 
 シーンに Cube を追加し、Inspector に `Test.cs` をドラッグアンドドロップします。
 
-![Cube に Test.cs を追加する](../assets/unity1.png)
+![Cube に Test.cs を追加する](../assets/unity-attach-script.png)
 
 ## コードを書く
 
@@ -49,13 +49,13 @@ public class Test : MenSharpBehaviour
 
 保存して Unity を再度フォーカスすると、MenSharp のコンパイルが自動で走り、次のように表示されます。
 
-![コンパイル結果](../assets/unity2.png)
+![コンパイル結果](../assets/unity-compile-result.png)
 
 ## 動作を確認する
 
 Play ボタンを押して Cube をクリックし、次のように出れば成功です。
 
-![実行結果](../assets/unity3.png)
+![実行結果](../assets/unity-play-result.png)
 
 ソースコードを保存すると Udon Assembly へ自動でコンパイルされ、ドラッグアンドドロップするだけで登録されます。
 
