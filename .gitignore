@@ -2,6 +2,10 @@
 
 /docs/doc.pdf
 /site/
+/docs/ja/assets/
+/docs/ja/stylesheets/
+/docs/en/assets/
+/docs/en/stylesheets/
 /node_modules/
 /.wrangler/
 

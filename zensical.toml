@@ -1,7 +1,9 @@
 [project]
-site_url = "https://mensharp-docs.projecttesca.workers.dev/"
+site_url = "https://mensharp-docs.projecttesca.workers.dev/ja/"
 site_name = "MenSharp Docs"
 site_description = "C# を Udon Assembly へコンパイルする MenSharp のドキュメントです。"
+docs_dir = "docs/ja"
+site_dir = "site/ja"
 # site_author = "Your name"
 
 copyright = "Copyright &copy; 2026 Project Tesca"
@@ -35,10 +37,13 @@ nav = [
 ]
 
 extra_css = ["stylesheets/extra.css"]
-# extra_javascript = ["javascripts/extra.js"]
 
 [project.extra]
 generator = false
+alternate = [
+  { name = "日本語", link = "/ja/", lang = "ja" },
+  { name = "English", link = "/en/", lang = "en" },
+]
 
 [[project.extra.social]]
 icon = "fontawesome/brands/discord"

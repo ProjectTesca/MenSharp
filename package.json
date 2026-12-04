@@ -1,6 +1,11 @@
 {
   "name": "mensharp-docs",
   "private": true,
+  "scripts": {
+    "docs:build": "sh tools/build-docs.sh",
+    "docs:serve:en": "sh tools/build-docs.sh sync && zensical serve -f zensical.en.toml",
+    "docs:deploy": "npm run docs:build && wrangler deploy"
+  },
   "devDependencies": {
     "wrangler": "^4.162.0"
   }
