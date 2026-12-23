@@ -71,4 +71,4 @@ https://x.com/poyotaro_vrc/status/2123295867117719940?a=KE_yPWQ-wSiStgkLJIM&s=20
 
 Roslynと比較して大体2~11倍高速です。
 
-![](./docs/bench/roslyn-1.png)
+![](./docs/ja/bench/roslyn-1.png)
