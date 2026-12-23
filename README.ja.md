@@ -63,6 +63,10 @@ public class Test : MenSharpBehaviour
 
 [https://mensharp.tesca.io/ja/](https://mensharp.tesca.io/ja/)
 
+## 使用例
+
+https://x.com/poyotaro_vrc/status/2123295867117719940?a=KE_yPWQ-wSiStgkLJIM&s=20
+
 ## どれくらい速いの？
 
 Roslynと比較して大体2~11倍高速です。
