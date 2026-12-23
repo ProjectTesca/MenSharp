@@ -61,7 +61,7 @@ public class Test : MenSharpBehaviour
 
 ## Documentation
 
-[./docs/doc.md](docs/doc.md)
+[https://mensharp.tesca.io/en/](https://mensharp.tesca.io/en/)
 
 ## How fast is it?
 
